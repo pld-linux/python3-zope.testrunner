@@ -6,13 +6,13 @@
 Summary:	Flexible test runner with layer support
 Summary(pl.UTF-8):	Elastyczne uruchamianie testów z obsługą warstw
 Name:		python3-zope.testrunner
-Version:	7.2
+Version:	8.4
 Release:	1
 License:	ZPL v2.1
 Group:		Libraries/Python
 #Source0Download: https://pypi.org/simple/zope.testrunner/
 Source0:	https://files.pythonhosted.org/packages/source/z/zope.testrunner/zope_testrunner-%{version}.tar.gz
-# Source0-md5:	9e41c200a79a18e33a631a2b5cf7c678
+# Source0-md5:	14dc2c8150b3e9edb87b20c9433e415c
 URL:		https://www.zope.org/
 BuildRequires:	python3 >= 1:3.9
 BuildRequires:	python3-devel >= 1:3.9
@@ -108,7 +108,6 @@ rm -rf $RPM_BUILD_ROOT
 %{py3_sitescriptdir}/zope/testrunner/*.py
 %{py3_sitescriptdir}/zope/testrunner/__pycache__
 %{py3_sitescriptdir}/zope.testrunner-%{version}-py*.egg-info
-%{py3_sitescriptdir}/zope.testrunner-%{version}-py*-nspkg.pth
 
 %files examples
 %defattr(644,root,root,755)
